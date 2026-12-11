@@ -31,13 +31,11 @@ Computer Science undergraduate at the **Royal University of Phnom Penh (RUPP), C
 **Databases & tools**  
 ![Databases and tools: MySQL, PostgreSQL, Git, GitHub, VS Code](https://skillicons.dev/icons?i=mysql,postgres,git,github,vscode)
 
-## Featured projects
+## Contact me
 
-### [Personal Portfolio](https://choem-vannin-portfolio.vercel.app)
-My portfolio website.
-
-### [NinStore](https://nin-store-cambodia.vercel.app)
-An e-commerce project.
+[![Email](https://img.shields.io/badge/Email-Contact%20me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:choemvannin2@gmail.com)
+[![Facebook](https://img.shields.io/badge/Facebook-Connect-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/share/1ADNogr9SQ/?mibextid=wwXIfr)
+[![Telegram](https://img.shields.io/badge/Telegram-Message-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/Choem_Vannin)
 
 ## GitHub stats
 
